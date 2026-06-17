@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EntreSkill Hub | Skill-to-Startup</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Nunito:wght@400;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">EntreSkill <span>Hub</span></a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#hero" class="nav-link active">Home</a>
+        <a href="pages/explore.html" class="nav-link">Explore</a>
+        <a href="#roadmap" class="nav-link">Roadmap</a>
+        <a href="pages/mentors.html" class="nav-link">Mentors</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle Dark Mode">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <a href="pages/login.html" class="btn btn-outline nav-btn">Login</a>
+        <a href="pages/register.html" class="btn btn-primary nav-btn">Register</a>
+        <button class="hamburger" id="hamburger">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="hero" class="hero">
+    <div class="container hero-container">
+      <div class="hero-content reveal">
+        <div class="badge-pill">🚀 Welcome to the Future of Entrepreneurship</div>
+        <h1 class="hero-title">Turn Your Skills Into <span class="gradient-text">Successful Businesses</span></h1>
+        <p class="hero-subtitle">The ultimate skill-to-startup enablement platform. Discover tailored business ideas, follow step-by-step learning roadmaps, and connect with expert mentors to build your empire.</p>
+        <div class="hero-buttons">
+          <a href="pages/explore.html" class="btn btn-primary btn-lg">Explore Ideas</a>
+          <a href="pages/mentors.html" class="btn btn-secondary btn-lg">Find Mentors</a>
+        </div>
+      </div>
+      <div class="hero-image reveal delay-1">
+        <div class="floating-card c1">
+          <i class="fa-solid fa-chart-line"></i>
+          <span>Growth Strategy</span>
+        </div>
+        <div class="floating-card c2">
+          <i class="fa-solid fa-lightbulb"></i>
+          <span>Idea Validation</span>
+        </div>
+        <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Entrepreneurs collaborating" class="hero-img">
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES SECTION -->
+  <section id="features" class="section bg-light">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Everything You Need to Succeed</h2>
+        <p class="section-subtitle">We provide a comprehensive ecosystem to transform your raw talent into a profitable venture.</p>
+      </div>
+      <div class="grid grid-3 features-grid">
+        <!-- Feature Cards -->
+        <div class="glass-card feature-card reveal">
+          <div class="feature-icon"><i class="fa-solid fa-clipboard-check"></i></div>
+          <h3>Skill Assessment</h3>
+          <p>Identify your strengths and uncover hidden talents with our AI-powered assessment tools.</p>
+        </div>
+        <div class="glass-card feature-card reveal delay-1">
+          <div class="feature-icon"><i class="fa-solid fa-bullseye"></i></div>
+          <h3>Business Recommendations</h3>
+          <p>Get personalized startup ideas perfectly matched to your skill profile and local market.</p>
+        </div>
+        <div class="glass-card feature-card reveal delay-2">
+          <div class="feature-icon"><i class="fa-solid fa-route"></i></div>
+          <h3>Business Roadmaps</h3>
+          <p>Follow clear, step-by-step execution plans tailored for your specific business idea.</p>
+        </div>
+        <div class="glass-card feature-card reveal">
+          <div class="feature-icon"><i class="fa-solid fa-book-open"></i></div>
+          <h3>Learning Resources</h3>
+          <p>Access curated courses, articles, and templates to bridge any skill gaps.</p>
+        </div>
+        <div class="glass-card feature-card reveal delay-1">
+          <div class="feature-icon"><i class="fa-solid fa-users"></i></div>
+          <h3>Mentor Guidance</h3>
+          <p>Connect with experienced industry veterans who have successfully walked the path.</p>
+        </div>
+        <div class="glass-card feature-card reveal delay-2">
+          <div class="feature-icon"><i class="fa-solid fa-chart-pie"></i></div>
+          <h3>Progress Tracking</h3>
+          <p>Monitor your startup journey from concept to launch with our interactive dashboard.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BUSINESS IDEAS SECTION (Preview) -->
+  <section id="ideas" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Curated Business Ideas</h2>
+        <p class="section-subtitle">Explore viable startup blueprints waiting for your skills.</p>
+      </div>
+      <div class="grid grid-3 ideas-grid">
+        
+        <div class="idea-card reveal">
+          <div class="idea-img" style="background-image: url('https://images.unsplash.com/photo-1556910103-1c02745a8019?auto=format&fit=crop&w=400&q=80');"></div>
+          <div class="idea-content">
+            <div class="idea-badges">
+              <span class="badge badge-orange">Food</span>
+              <span class="badge badge-green">Low Cost</span>
+            </div>
+            <h3>Tiffin Service</h3>
+            <p>Start a local home-cooked meal delivery service for working professionals.</p>
+            <div class="idea-meta">
+              <div><i class="fa-solid fa-wallet"></i> Est. Cost: $200</div>
+              <div><i class="fa-solid fa-gauge"></i> Difficulty: Low</div>
+            </div>
+            <a href="#roadmap" class="btn btn-outline btn-full">View Roadmap</a>
+          </div>
+        </div>
+
+        <div class="idea-card reveal delay-1">
+          <div class="idea-img" style="background-image: url('https://images.unsplash.com/photo-1584288019487-6e65a7f23fcb?auto=format&fit=crop&w=400&q=80');"></div>
+          <div class="idea-content">
+            <div class="idea-badges">
+              <span class="badge badge-purple">Craft</span>
+              <span class="badge badge-blue">Medium Cost</span>
+            </div>
+            <h3>Tailoring Business</h3>
+            <p>Custom clothing, alterations, and boutique design studio.</p>
+            <div class="idea-meta">
+              <div><i class="fa-solid fa-wallet"></i> Est. Cost: $500</div>
+              <div><i class="fa-solid fa-gauge"></i> Difficulty: Medium</div>
+            </div>
+            <a href="#roadmap" class="btn btn-outline btn-full">View Roadmap</a>
+          </div>
+        </div>
+
+        <div class="idea-card reveal delay-2">
+          <div class="idea-img" style="background-image: url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=400&q=80');"></div>
+          <div class="idea-content">
+            <div class="idea-badges">
+              <span class="badge badge-blue">Tech</span>
+              <span class="badge badge-orange">High Growth</span>
+            </div>
+            <h3>Digital Marketing Agency</h3>
+            <p>Help local businesses grow their online presence and sales.</p>
+            <div class="idea-meta">
+              <div><i class="fa-solid fa-wallet"></i> Est. Cost: $100</div>
+              <div><i class="fa-solid fa-gauge"></i> Difficulty: Medium</div>
+            </div>
+            <a href="#roadmap" class="btn btn-outline btn-full">View Roadmap</a>
+          </div>
+        </div>
+
+      </div>
+      <div style="text-align: center; margin-top: 3rem;">
+        <a href="pages/explore.html" class="btn btn-primary btn-lg">Explore All Ideas</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROADMAP SECTION -->
+  <section id="roadmap" class="section bg-light">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Your Launch Roadmap</h2>
+        <p class="section-subtitle">A proven 6-step framework to launch any of our curated business ideas.</p>
+      </div>
+      
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot">1</div>
+          <div class="timeline-content glass-card">
+            <h3>Idea Validation</h3>
+            <p>Test your concept with potential customers before spending money. Run surveys and secure your first pre-orders.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot">2</div>
+          <div class="timeline-content glass-card">
+            <h3>Skills Required</h3>
+            <p>Identify and acquire the missing technical or business skills needed to execute your idea effectively.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot">3</div>
+          <div class="timeline-content glass-card">
+            <h3>Tools & Budget</h3>
+            <p>List exactly what equipment, software, and capital you need to build your MVP (Minimum Viable Product).</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot">4</div>
+          <div class="timeline-content glass-card">
+            <h3>Legal Registration</h3>
+            <p>Register your business entity, obtain necessary licenses, and open a dedicated business bank account.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot">5</div>
+          <div class="timeline-content glass-card">
+            <h3>Marketing Basics</h3>
+            <p>Set up your social media profiles, create a simple landing page, and launch your initial marketing campaigns.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot">6</div>
+          <div class="timeline-content glass-card">
+            <h3>Launch Business</h3>
+            <p>Go live! Start fulfilling orders, gather customer feedback, and iterate on your product or service.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS SECTION -->
+  <section id="testimonials" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Success Stories</h2>
+        <p class="section-subtitle">Hear from users who turned their skills into thriving businesses.</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="testimonial-card glass-card reveal">
+          <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+          <p class="review-text">"EntreSkill Hub gave me the exact roadmap I needed. I went from baking as a hobby to running a profitable custom cake business in 3 months!"</p>
+          <div class="user-info">
+            <img src="https://randomuser.me/api/portraits/women/22.jpg" alt="User">
+            <div>
+              <h4>Emily Watson</h4>
+              <span>Founder, Sweet Treats</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card glass-card reveal delay-1">
+          <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+          <p class="review-text">"The mentor connections are invaluable. My mentor helped me avoid legal pitfalls when setting up my freelance graphic design agency."</p>
+          <div class="user-info">
+            <img src="https://randomuser.me/api/portraits/men/11.jpg" alt="User">
+            <div>
+              <h4>James Carter</h4>
+              <span>Freelance Designer</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card glass-card reveal delay-2">
+          <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+          <p class="review-text">"I had the technical skills but no business knowledge. The platform's learning resources bridged that gap perfectly."</p>
+          <div class="user-info">
+            <img src="https://randomuser.me/api/portraits/men/55.jpg" alt="User">
+            <div>
+              <h4>Marcus Lin</h4>
+              <span>Tech Consultant</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ SECTION -->
+  <section id="faq" class="section bg-light">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-subtitle">Got questions? We've got answers.</p>
+      </div>
+      <div class="faq-container reveal">
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>Is EntreSkill Hub free to use?</h3>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>We offer a generous free tier that includes skill assessment and basic business ideas. Premium features like advanced roadmaps and 1-on-1 mentorship require a subscription.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>How are business ideas recommended?</h3>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Our algorithm analyzes your input skills, available budget, and interests to match you with proven business blueprints from our database.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>Can I become a mentor?</h3>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Absolutely! If you have successfully run a business for over 3 years, you can apply through our mentor portal to start guiding the next generation of entrepreneurs.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">EntreSkill <span>Hub</span></a>
+          <p>Empowering the next generation of grassroots entrepreneurs to turn their unique skills into successful, sustainable businesses.</p>
+          <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="pages/explore.html">Explore Ideas</a></li>
+            <li><a href="#roadmap">Roadmaps</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h3>Resources</h3>
+          <ul>
+            <li><a href="pages/resources.html">Resources</a></li>
+            <li><a href="pages/mentors.html">Find a Mentor</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h3>Contact Us</h3>
+          <ul>
+            <li><i class="fa-solid fa-envelope"></i> hello@entreskill.com</li>
+            <li><i class="fa-solid fa-phone"></i> +1 (555) 123-4567</li>
+            <li><i class="fa-solid fa-location-dot"></i> 123 Startup Ave, Tech City</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 EntreSkill Hub. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script src="js/faq.js"></script>
+</body>
+</html>

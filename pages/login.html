@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EntreSkill Hub | Login</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Nunito:wght@400;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="../index.html" class="logo">EntreSkill <span>Hub</span></a>
+      <nav class="nav-links" id="nav-links">
+        <a href="../index.html" class="nav-link">Home</a>
+        <a href="explore.html" class="nav-link">Explore</a>
+        <a href="../index.html#roadmap" class="nav-link">Roadmap</a>
+        <a href="mentors.html" class="nav-link">Mentors</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle Dark Mode"><i class="fa-solid fa-moon"></i></button>
+        <a href="login.html" class="btn btn-outline nav-btn active">Login</a>
+        <a href="register.html" class="btn btn-primary nav-btn">Register</a>
+        <button class="hamburger" id="hamburger"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main style="padding-top: 120px; min-height: 80vh; display: flex; align-items: center; justify-content: center;">
+    <div class="container" style="width: 100%; max-width: 450px;">
+      <div class="glass-card text-center reveal">
+        <h3 style="font-size: 1.8rem; margin-bottom: 0.5rem; text-align: center;">Welcome Back</h3>
+        <p style="color: var(--text-muted); margin-bottom: 2rem; text-align: center;">Login to your EntreSkill Hub account.</p>
+        <form class="auth-form" onsubmit="event.preventDefault();">
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" placeholder="Enter your email" required>
+          </div>
+          <div class="form-group">
+            <label>Password</label>
+            <input type="password" placeholder="Enter your password" required>
+          </div>
+          <button class="btn btn-primary btn-full btn-lg" style="margin-top: 1rem;">Login</button>
+        </form>
+        <p style="text-align: center; margin-top: 1.5rem; font-size: 0.9rem; color: var(--text-muted);">
+          Don't have an account? <a href="register.html" style="color: var(--primary); font-weight: 600;">Register here</a>
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="logo">EntreSkill <span>Hub</span></a>
+          <p>Empowering the next generation of grassroots entrepreneurs.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 EntreSkill Hub. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+/* =========================
+   MEDIA QUERIES
+   ========================= */
+@media (max-width: 992px) {
+  .hero-container { flex-direction: column; text-align: center; padding-top: 2rem; }
+  .hero-title { font-size: 2.5rem; }
+  .hero-actions { justify-content: center; }
+  .c1 { left: 0; top: 0; }
+  .c2 { right: 0; bottom: 0; }
+}
+
+@media (max-width: 768px) {
+  .nav-links, .nav-btn { display: none; }
+  .hamburger { display: block; }
+  .nav-container.active .nav-links {
+    display: flex; flex-direction: column; position: absolute; top: 100%; left: 0; width: 100%;
+    background: var(--card-bg); padding: 1.5rem; border-bottom: 1px solid var(--border-color); box-shadow: var(--shadow-md);
+  }
+  .nav-container.active .nav-btn { display: inline-flex; margin-top: 1rem; }
+  
+  .timeline::before { left: 2rem; }
+  .timeline-item { width: 100%; padding-left: 4rem; padding-right: 0; }
+  .timeline-item:nth-child(even) { left: 0; padding-left: 4rem; }
+  .timeline-dot { left: 1rem !important; right: auto; }
+}
