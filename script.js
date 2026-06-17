@@ -167,7 +167,7 @@ document.addEventListener('DOMContentLoaded', () => {
       cost: '$200',
       difficulty: 'Low',
       tags: ['Food', 'Low Cost'],
-      img: 'https://images.unsplash.com/photo-1556910103-1c02745a8019?auto=format&fit=crop&w=400&q=80'
+      img: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2j4TtI3Xg1w0ah86BGSnsBO5VpxQVHmCerA&s'
     },
     {
       title: 'Custom Bakery',
@@ -176,7 +176,7 @@ document.addEventListener('DOMContentLoaded', () => {
       cost: '$400',
       difficulty: 'Medium',
       tags: ['Food', 'Creative'],
-      img: 'https://images.unsplash.com/photo-1557925923-33b251bec854?auto=format&fit=crop&w=400&q=80'
+      img: 'https://cremecastle.in/cdn/shop/files/Custom_Cake_Chef_Making_copy.jpg?v=1737693765'
     },
     {
       title: 'Tailoring Business',
@@ -185,7 +185,7 @@ document.addEventListener('DOMContentLoaded', () => {
       cost: '$500',
       difficulty: 'Medium',
       tags: ['Craft', 'Medium Cost'],
-      img: 'https://images.unsplash.com/photo-1584288019487-6e65a7f23fcb?auto=format&fit=crop&w=400&q=80'
+      img: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaPqRYbqa61mRP08jHwTkw2eaNSizXadLqng&s'
     },
     {
       title: 'Digital Marketing Agency',
