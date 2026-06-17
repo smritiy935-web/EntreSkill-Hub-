@@ -143,7 +143,6 @@ EntreSkill-Hub/
 ├── pages/
 │   ├── explore.html
 │   ├── mentors.html
-│   ├── dashboard.html
 │   ├── resources.html
 │   ├── login.html
 │   └── register.html

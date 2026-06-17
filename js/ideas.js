@@ -1,44 +1,10 @@
 document.addEventListener('DOMContentLoaded', () => {
 
-  // Animated Counters
-  let countersAnimated = false;
-  
-  window.animateCounters = function() {
-    if (countersAnimated) return;
-    
-    const counters = document.querySelectorAll('.counter');
-    counters.forEach(counter => {
-      const target = +counter.getAttribute('data-target');
-      const duration = 2000; // ms
-      const increment = target / (duration / 16); // 60fps
-      
-      let current = 0;
-      const updateCounter = () => {
-        current += increment;
-        if (current < target) {
-          counter.innerText = Math.ceil(current);
-          requestAnimationFrame(updateCounter);
-        } else {
-          counter.innerText = target;
-        }
-      };
-      updateCounter();
-    });
-    
-    countersAnimated = true;
-  }
-
-  // If dashboard is immediately visible
-  const dashMockup = document.querySelector('.dashboard-mockup');
-  if (dashMockup && dashMockup.classList.contains('active')) {
-    animateCounters();
-  }
-
   // Skill Profiling & Dynamic Business Ideas
   const allIdeas = [
-    { title: 'Tiffin Service', skill: 'Cooking', desc: 'Start a local home-cooked meal delivery service for working professionals.', cost: '$200', difficulty: 'Low', tags: ['Food', 'Low Cost'], img: 'https://images.unsplash.com/photo-1556910103-1c02745a8019?auto=format&fit=crop&w=400&q=80' },
-    { title: 'Custom Bakery', skill: 'Cooking', desc: 'Bake custom cakes and pastries for birthdays, weddings, and events.', cost: '$400', difficulty: 'Medium', tags: ['Food', 'Creative'], img: 'https://images.unsplash.com/photo-1557925923-33b251bec854?auto=format&fit=crop&w=400&q=80' },
-    { title: 'Tailoring Business', skill: 'Tailoring', desc: 'Custom clothing, alterations, and boutique design studio.', cost: '$500', difficulty: 'Medium', tags: ['Craft', 'Medium Cost'], img: 'https://images.unsplash.com/photo-1584288019487-6e65a7f23fcb?auto=format&fit=crop&w=400&q=80' },
+    { title: 'Tiffin Service', skill: 'Cooking', desc: 'Start a local home-cooked meal delivery service for working professionals.', cost: '$200', difficulty: 'Low', tags: ['Food', 'Low Cost'], img: 'https://images.unsplash.com/photo-1780504863041-931cbb1d9694?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8VGlmZmluJTIwU2VydmljZXxlbnwwfHwwfHx8MA%3D%3D' },
+    { title: 'Custom Bakery', skill: 'Cooking', desc: 'Bake custom cakes and pastries for birthdays, weddings, and events.', cost: '$400', difficulty: 'Medium', tags: ['Food', 'Creative'], img: 'https://plus.unsplash.com/premium_photo-1664303999403-7db8deeef04a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8Q3VzdG9tJTIwQmFrZXJ5fGVufDB8fDB8fHww' },
+    { title: 'Tailoring Business', skill: 'Tailoring', desc: 'Custom clothing, alterations, and boutique design studio.', cost: '$500', difficulty: 'Medium', tags: ['Craft', 'Medium Cost'], img: 'https://plus.unsplash.com/premium_photo-1682089748132-d9bda2c7a220?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8VGFpbG9yaW5nJTIwQnVzaW5lc3N8ZW58MHx8MHx8fDA%3D' },
     { title: 'Digital Marketing Agency', skill: 'Tech', desc: 'Help local businesses grow their online presence and sales.', cost: '$100', difficulty: 'Medium', tags: ['Tech', 'High Growth'], img: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=400&q=80' },
     { title: 'Web Development Freelancer', skill: 'Tech', desc: 'Build custom websites and web applications for small businesses.', cost: '$50', difficulty: 'High', tags: ['Tech', 'High Margin'], img: 'https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=400&q=80' },
     { title: 'Handmade Crafts Store', skill: 'Art', desc: 'Sell your handmade art and crafts online via Etsy or local markets.', cost: '$150', difficulty: 'Low', tags: ['Art', 'Creative'], img: 'https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=400&q=80' },

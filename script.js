@@ -1,3 +1,12 @@
+/* 
+  ==============================================================
+  DEPRECATED: This file is no longer used by the application!
+  Please edit the files inside the "js/" folder instead:
+  - js/script.js (for navbar, dark mode, animations)
+  - js/dashboard.js (for business ideas and counters)
+  - js/faq.js (for faq logic)
+  ==============================================================
+*/
 document.addEventListener('DOMContentLoaded', () => {
 
   // 1. Mobile Menu Toggle
@@ -167,7 +176,7 @@ document.addEventListener('DOMContentLoaded', () => {
       cost: '$200',
       difficulty: 'Low',
       tags: ['Food', 'Low Cost'],
-      img: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2j4TtI3Xg1w0ah86BGSnsBO5VpxQVHmCerA&s'
+      img: 'https://images.unsplash.com/photo-1780504863041-931cbb1d9694?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8VGlmZmluJTIwU2VydmljZXxlbnwwfHwwfHx8MA%3D%3D'
     },
     {
       title: 'Custom Bakery',
@@ -176,7 +185,7 @@ document.addEventListener('DOMContentLoaded', () => {
       cost: '$400',
       difficulty: 'Medium',
       tags: ['Food', 'Creative'],
-      img: 'https://cremecastle.in/cdn/shop/files/Custom_Cake_Chef_Making_copy.jpg?v=1737693765'
+      img: 'https://plus.unsplash.com/premium_photo-1664303999403-7db8deeef04a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8Q3VzdG9tJTIwQmFrZXJ5fGVufDB8fDB8fHww'
     },
     {
       title: 'Tailoring Business',
@@ -185,7 +194,7 @@ document.addEventListener('DOMContentLoaded', () => {
       cost: '$500',
       difficulty: 'Medium',
       tags: ['Craft', 'Medium Cost'],
-      img: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaPqRYbqa61mRP08jHwTkw2eaNSizXadLqng&s'
+      img: 'https://plus.unsplash.com/premium_photo-1682089748132-d9bda2c7a220?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8VGFpbG9yaW5nJTIwQnVzaW5lc3N8ZW58MHx8MHx8fDA%3D'
     },
     {
       title: 'Digital Marketing Agency',
